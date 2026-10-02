@@ -43,7 +43,7 @@ Working system
 
 ## Explore the wiki
 
-- [README](README) — full overview
+- [README](Home) — full overview
 - [Foundations](Foundations) — security principles and CIA Triad
 - [Role and Mindset](Role-and-Mindset)
 - [Tools of the Trade](Tools-of-the-Trade)
