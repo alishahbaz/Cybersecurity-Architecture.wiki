@@ -1,4 +1,4 @@
-# 🏠 Cybersecurity Architecture Wiki
+# 🏠 Cybersecurity Architecture
 
 This wiki explains the **role, mindset, tools, and domains** of a cybersecurity architect.
 
